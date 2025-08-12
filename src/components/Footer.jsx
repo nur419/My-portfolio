@@ -7,10 +7,18 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: FaGithub , href: "https://github.com/nur419", label: "GitHub" },
-    { icon: FaLinkedin , href: "https://www.linkedin.com/in/nurnobisarker/?originalSubdomain=bd", label: "LinkedIn" },
-    { icon: FaTwitter , href: "https://x.com/NURNOBISARKER71", label: "Twitter" },
-    { icon: IoMdMail , href: "mailto:contact@example.com", label: "Email" },
+    { icon: FaGithub, href: "https://github.com/nur419", label: "GitHub" },
+    {
+      icon: FaLinkedin,
+      href: "https://www.linkedin.com/in/nurnobisarker/?originalSubdomain=bd",
+      label: "LinkedIn",
+    },
+    {
+      icon: FaTwitter,
+      href: "https://x.com/NURNOBISARKER71",
+      label: "Twitter",
+    },
+    { icon: IoMdMail, href: "mailto:contact@example.com", label: "Email" },
   ];
 
   const scrollToTop = () => {
@@ -19,7 +27,7 @@ const Footer = () => {
 
   return (
     <footer className="bg-gradient-to-br from-surface to-surface-elevated border-t border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="max-w-7xl text-white mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid md:grid-cols-3 gap-8 items-center">
           {/* Logo & Tagline */}
           <div className="text-center md:text-left">
@@ -27,13 +35,13 @@ const Footer = () => {
               onClick={scrollToTop}
               className="text-2xl font-bold bg-gradient-to-r from-primary to-accent-purple bg-clip-text text-transparent hover:scale-105 transition-transform duration-300"
             >
-              NUR Developer 
+              NUR Developer
             </button>
             <p className="text-text-muted text-sm mt-2">
               Full Stack Developer & Digital Creator
             </p>
           </div>
- 
+
           {/* Social Links */}
           <div className="flex justify-center gap-4">
             {socialLinks.map((social) => (

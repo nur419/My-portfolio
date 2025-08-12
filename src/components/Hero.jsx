@@ -43,7 +43,7 @@ const Hero = () => {
       className="min-h-screen flex items-center justify-center relative overflow-hidden"
     >
       {/* Background Elements */}
-      <div className="absolute inset-0 bg-gradient-to-br from-base-200 via-base-300 to-base-100">
+      <div className="absolute inset-0">
         <div className="absolute top-20 left-10 w-72 h-72 bg-primary/20 rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-secondary/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent/10 rounded-full blur-3xl"></div>
@@ -55,7 +55,7 @@ const Hero = () => {
           <div className="  space-y-8 text-center lg:text-left">
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold">
-                <span className="text-base-content">
+                <span className=" text-white">
                   Hi, I'm
                   <MyComponent></MyComponent>
                 </span>
@@ -70,7 +70,7 @@ const Hero = () => {
                   animateBy="words"
                   direction="top"
                   // onAnimationComplete={handleAnimationComplete}
-                  className="text-2xl mb-8 text-black"
+                  className="text-2xl mb-8 text-white"
                 />
               </p>
             </div>
@@ -90,7 +90,7 @@ const Hero = () => {
                     .getElementById("projects")
                     ?.scrollIntoView({ behavior: "smooth" })
                 }
-                className="btn btn-outline gap-2"
+                className="btn btn-outline text-white hover:bg-emerald-300 gap-2"
               >
                 View Projects
               </button>
@@ -108,7 +108,7 @@ const Hero = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="btn btn-ghost btn-circle hover:scale-110 transition-all duration-300"
+                  className="btn btn-ghost text-white btn-circle hover:scale-110 hover:bg-emerald-400 transition-all duration-300"
                 >
                   {social.icon}
                 </a>

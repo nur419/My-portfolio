@@ -36,9 +36,44 @@ const Skills = () => {
       ],
     },
   ];
+  const otherTechonology = [
+    {
+      image:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+    },
+    {
+      image:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    },
+    {
+      image:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    },
+    {
+      image:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+    },
+    {
+      image:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg",
+    },
+    {
+      image:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg",
+    },
+     {
+      image:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
+    },
+    
+      {
+      image:
+        " https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg",
+    },
+  ];
 
   return (
-    <section id="skills" className="py-20 bg-base-100">
+    <section id="skills" className="py-20 ">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16" data-aos="fade-right">
@@ -57,7 +92,7 @@ const Skills = () => {
           {skillCategories.map((category, categoryIndex) => (
             <div
               key={categoryIndex}
-              className="card bg-base-200 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+              className="card border shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
             >
               <div className="card-body" data-aos="fade-up-left">
                 <h3 className="text-xl font-semibold text-center bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">
@@ -90,30 +125,17 @@ const Skills = () => {
 
         {/* Additional Skills Tags */}
         <div className="mt-16 text-center">
-          <h3 className="text-2xl font-semibold mb-8 text-gray-800">
+          <h3 className="text-2xl text-white font-semibold mb-8 ">
             Other Technologies & Tools
           </h3>
           <Marquee play={true} delay={10}>
             <div className="flex flex-wrap justify-center gap-3">
-              {[
-                "JavaScript",
-                "Python",
-                "GraphQL",
-                "Firebase",
-                "Vercel",
-                "Netlify",
-                "Context API",
-                "Vite",
-                "SASS",
-                "Material-UI",
-                "Chakra UI",
-                "Framer Motion",
-              ].map((tech, index) => (
+              {otherTechonology.map((tech, index) => (
                 <span
                   key={index}
-                  className="px-4 py-2 bg-base-200 border border-gray-300 rounded-full text-sm text-gray-600 hover:text-blue-500 hover:border-blue-400 transition-all duration-300 hover:scale-105 cursor-default"
+                  className="px-4 py-2   border rounded-tr-lg rounded-bl-lg  text-sm text-white hover:text-blue-500 hover:border-blue-400 transition-all duration-300 hover:scale-105 cursor-default"
                 >
-                  {tech}
+                  <img className="w-30 bg-cover " src={tech.image} alt="tech" />
                 </span>
               ))}
             </div>

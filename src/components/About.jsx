@@ -30,15 +30,17 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 bg-base-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="about" className="py-20 ">
+     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent" data-up="fade-up">
+            <span
+              className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent"
+              data-up="fade-up"
+            >
               About Me
             </span>
-           
           </h2>
           <p className="text-xl text-gray-500 max-w-3xl mx-auto">
             Get to know the person behind the code
@@ -48,20 +50,20 @@ const About = () => {
         {/* Content Grid */}
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Story Section */}
-          <div className="space-y-6" data-aos="fade-up-left">
-            <p className="text-gray-700 leading-relaxed" >
+          <div className="space-y-6 text-gray-400" data-aos="fade-up-left">
+            <p className=" leading-relaxed">
               My programming journey began during my university years when I
               discovered the magic of turning ideas into digital reality. What
               started as curiosity about how websites work quickly evolved into
               a deep passion for full-stack development.
             </p>
-            <p className="text-gray-700 leading-relaxed">
+            <p className="leading-relaxed">
               I specialize in creating modern web applications using React,
               Node.js, and cloud technologies. I love the challenge of solving
               complex problems and the satisfaction of seeing users interact
               with something I've built from scratch.
             </p>
-            <p className="text-gray-700 leading-relaxed">
+            <p className=" leading-relaxed">
               When I'm not coding, you'll find me exploring digital art, playing
               football with friends, or diving into the latest indie games. I
               believe that diverse interests fuel creativity in programming.
@@ -69,22 +71,25 @@ const About = () => {
           </div>
 
           {/* Highlights Section */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6" data-aos="zoom-out-right">
+          <div
+            className="grid grid-cols-1 md:grid-cols-2 gap-6"
+            data-aos="zoom-out-right"
+          >
             {highlights.map((item, index) => (
-              <Card
+              <div
                 key={index}
-                className="bg-gradient-to-br from-base-100 to-base-200 border border-gray-200 hover:shadow-xl transition-all duration-300 hover:scale-105 group"
+                className="card border  hover:shadow-xl transition-all duration-300 hover:scale-105 group bg-transparent"
               >
-                <CardContent className="p-6 text-center">
+                <div className="card-body items-center text-center">
                   <div className="inline-flex items-center justify-center w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-lg mb-4 group-hover:scale-110 transition-transform duration-300">
                     <item.icon className="h-6 w-6 text-white" />
                   </div>
-                  <h3 className="text-lg font-semibold text-gray-800 mb-2">
+                  <h3 className="text-lg font-semibold text-white mb-2">
                     {item.title}
                   </h3>
-                  <p className="text-gray-500 text-sm">{item.description}</p>
-                </CardContent>
-              </Card>
+                  <p className="text-gray-400 text-sm">{item.description}</p>
+                </div>
+              </div>
             ))}
           </div>
         </div>
@@ -97,7 +102,7 @@ const About = () => {
             { number: "15+", label: "Technologies" },
             { number: "100%", label: "Client Satisfaction" },
           ].map((stat, index) => (
-            <div key={index} className="space-y-2">
+            <div key={index} className="space-y-2 border py-5">
               <div className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
                 <CountUp
                   from={0}

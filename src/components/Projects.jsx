@@ -63,7 +63,7 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects" className="py-20 bg-base-200">
+    <section id="projects" className="py-20 ">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Title */}
@@ -71,7 +71,7 @@ const Projects = () => {
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
               Featured Projects
-            </span>
+            </span>  
           </h2>
           <p className="text-xl text-gray-500 max-w-3xl mx-auto">
             A showcase of my recent work and technical capabilities
@@ -83,7 +83,7 @@ const Projects = () => {
           {displayedProjects.map((project) => (
             <div
               key={project.id}
-              className="card bg-base-100 shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105 relative"
+              className="card border border-gray-600 text-white shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105 relative"
             >
               {project.featured && (
                 <div className="absolute top-4 right-4">
@@ -147,7 +147,7 @@ const Projects = () => {
           <div className="text-center">
             <button
               onClick={() => setShowAll(true)}
-              className="btn btn-outline btn-lg hover:scale-105 transition-transform"
+              className="btn btn-outline btn-lg text-white hover:text-emerald-300 hover:scale-105 transition-transform"
             >
               View All Projects
             </button>
